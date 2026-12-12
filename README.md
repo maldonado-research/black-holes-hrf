@@ -10,6 +10,12 @@ By [Ricardo Maldonado](https://orcid.org/0009-0009-3937-6527). This repository d
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22400638-blue)](https://doi.org/10.5281/zenodo.22400638)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
 
+## Research update · 12 December 2026
+
+[Can a surface resonance distinguish two candidate clocks?](research/boundary/) In a synthetic rotating scalar model, two candidate clocks can give identical reflected power at every frequency when the angular pattern of incoming waves can vary smoothly. Holding that pattern fixed can separate them with two measurements, but adding one more angular mode defeats that particular test.
+
+The [derivation](research/boundary/MODEL.md), [proof](research/boundary/PROOF.md) and runnable checks are a GitHub methods addendum. They use no event data and leave the Zenodo v5.3 release unchanged.
+
 ## In More Basic Terms
 
 When two black holes merge, the new black hole settles down by sending out gravitational waves. Think of the fading sound of a bell after it is struck. Here, the question is whether that signal could help us test a proposed response at a black hole's horizon.
@@ -56,7 +62,7 @@ This uses only the Python standard library and works offline. It checks all **15
 
 - **v72** is the internal research checkpoint, sealed August 17, 2026. Some historical generated documents carry July 12 dates.
 - **v5.3** is the Zenodo publication version, published September 5, 2026: [record 22400638](https://zenodo.org/records/22400638).
-- **GitHub v5.3** is a companion distribution of those bytes, with new navigation, citation, and integrity-checking documentation. It does not denote a new scientific analysis.
+- **GitHub v5.3** is a companion distribution of those bytes, with new navigation, citation, and integrity-checking documentation. The December methods addendum is tracked separately by Git commit.
 
 Historical files retain their original preparation language, recommendations, and recorded results. Their publication-status wording is superseded by the published Zenodo record; the September audit supplies the documented residual-sign correction. See [provenance and corrections](docs/PROVENANCE.md).
 
