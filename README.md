@@ -10,6 +10,12 @@ By [Ricardo Maldonado](https://orcid.org/0009-0009-3937-6527). This repository d
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22400638-blue)](https://doi.org/10.5281/zenodo.22400638)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
 
+## Research update · 13 December 2026
+
+[Can a finite pulse hide a surface resonance?](research/causal/) Two clocks in the rotating scalar model can agree in total reflected power at every frequency, even for waves that start and stop in finite time. The power goes in different directions. An ideal measurement weighted by latitude can separate the clocks under the stated calibration assumptions.
+
+The [proof](research/causal/PROOF.md), [finite-pulse test](research/causal/GATE.md) and [angular measurement](research/causal/ANGULAR.md) use synthetic waves. No gravitational-wave detection or real surface is inferred.
+
 ## Research update · 12 December 2026
 
 [Can a surface resonance distinguish two candidate clocks?](research/boundary/) In a synthetic rotating scalar model, two candidate clocks can give identical reflected power at every frequency when the angular pattern of incoming waves can vary smoothly. Holding that pattern fixed can separate them with two measurements, but adding one more angular mode defeats that particular test.
@@ -62,7 +68,7 @@ This uses only the Python standard library and works offline. It checks all **15
 
 - **v72** is the internal research checkpoint, sealed August 17, 2026. Some historical generated documents carry July 12 dates.
 - **v5.3** is the Zenodo publication version, published September 5, 2026: [record 22400638](https://zenodo.org/records/22400638).
-- **GitHub v5.3** is a companion distribution of those bytes, with new navigation, citation, and integrity-checking documentation. The December methods addendum is tracked separately by Git commit.
+- **GitHub v5.3** is a companion distribution of those bytes, with new navigation, citation, and integrity-checking documentation. The December methods notes are tracked separately by Git commit.
 
 Historical files retain their original preparation language, recommendations, and recorded results. Their publication-status wording is superseded by the published Zenodo record; the September audit supplies the documented residual-sign correction. See [provenance and corrections](docs/PROVENANCE.md).
 
