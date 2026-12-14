@@ -10,6 +10,12 @@ By [Ricardo Maldonado](https://orcid.org/0009-0009-3937-6527). This repository d
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22400638-blue)](https://doi.org/10.5281/zenodo.22400638)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
 
+## Research update · 14 December 2026
+
+[Can a distant observer distinguish two surface clocks?](research/exterior/) In a synthetic scalar calculation, propagation through a rotating Kerr exterior erases the guarantee of the surface power test. From one direction, measuring amplitude and phase at four frequencies can distinguish the clocks with two allowed angular modes. Adding a third mode lets the signals match exactly. Six selected frequencies separate them again if the source spectrum is constrained.
+
+The [arrival-time proof](research/exterior/DELAY.md) applies to the stored numerical response table. A [separate bound](research/exterior/BOUND.md) limits how much the total returned power can change for an identical incoming wave. There is no new event analysis or HRF detection.
+
 ## Research update · 13 December 2026
 
 [Can a finite pulse hide a surface resonance?](research/causal/) Two clocks in the rotating scalar model can agree in total reflected power at every frequency, even for waves that start and stop in finite time. The power goes in different directions. An ideal measurement weighted by latitude can separate the clocks under the stated calibration assumptions.
